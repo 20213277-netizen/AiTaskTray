@@ -1,0 +1,36 @@
+{
+    "refreshSeconds":  3,
+    "staleMinutes":  15,
+    "notificationsEnabled":  true,
+    "soundEnabled":  true,
+    "quietHoursEnabled":  false,
+    "quietStart":  "22:00",
+    "quietEnd":  "08:00",
+    "notifyCompleted":  true,
+    "notifyFailed":  true,
+    "notifyWaiting":  true,
+    "notifyStale":  true,
+    "autoStart":  true,
+    "enabledServices":  [
+                            "ChatGPT",
+                            "Codex",
+                            "Claude",
+                            "Gemini"
+                        ],
+    "notifyServices":  [
+                           "ChatGPT",
+                           "Codex",
+                           "Claude",
+                           "Gemini"
+                       ],
+    "notificationDurationSeconds":  7,
+    "widgetWidth":  132,
+    "popupWidth":  470,
+    "popupHeight":  610,
+    "dockInsideTaskbar":  true,
+    "preferDesktopApps":  true,
+    "webFallbackEnabled":  false,
+    "codexIntegrationEnabled":  true,
+    "codexRecentThreadCount":  10,
+    "codexSessionRoot":  "%USERPROFILE%\\.codex"
+}

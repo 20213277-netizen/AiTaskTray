@@ -1,0 +1,15 @@
+{
+  "id": "codex-dashboard",
+  "service": "Codex",
+  "project": "AI 작업 관리 시스템",
+  "title": "AI 통합 대시보드 구현",
+  "status": "running",
+  "progress": 68,
+  "startedAt": "2026-06-22T07:30:32+09:00",
+  "updatedAt": "2026-06-22T08:20:00+09:00",
+  "result": "작업표시줄 상태창, 여러 Codex 채팅, 토큰 상태창을 통합하고 있습니다.",
+  "appUrl": "codex://",
+  "url": "",
+  "allowWebFallback": false,
+  "approvalRequired": false
+}

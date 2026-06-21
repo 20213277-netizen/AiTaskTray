@@ -1,0 +1,9 @@
+*.log
+data/history.json
+.gh-auth.*
+
+# Windows and editor artifacts
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

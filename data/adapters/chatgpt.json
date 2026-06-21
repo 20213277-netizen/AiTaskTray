@@ -1,0 +1,15 @@
+{
+  "id": "chatgpt-research",
+  "service": "ChatGPT",
+  "project": "연동 방식 조사",
+  "title": "자료 조사 및 요약",
+  "status": "completed",
+  "progress": 100,
+  "startedAt": "2026-06-22T07:17:32+09:00",
+  "updatedAt": "2026-06-22T08:20:00+09:00",
+  "result": "데스크톱 앱 우선 실행 방식으로 전환했습니다.",
+  "appUrl": "chatgpt://",
+  "url": "",
+  "allowWebFallback": false,
+  "approvalRequired": false
+}
